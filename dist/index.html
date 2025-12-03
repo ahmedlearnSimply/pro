@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed - Web Developer & Backend Specialist Portfolio" />
+  <title>Mohamed | Web Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS Animation CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <script type="module" crossorigin src="/assets/index-D9f2QZrt.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-QbowSXUa.css">
+</head>
+
+<body>
+  <div class="background-gradient"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Mohamed<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="btn-primary">Contact Me</a>
+      </div>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <div class="close-menu"><i class="fas fa-times"></i></div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact Me</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-up">
+        <span class="badge">Backend-Focused Developer</span>
+        <h1>Building Scalable <br> <span class="gradient-text">Web Systems</span></h1>
+        <p>I am Mohamed, a passionate Web Developer specializing in PHP, Laravel, and robust backend architectures. I
+          build secure, user-friendly applications that solve real-world problems.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="#" target="_blank"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="code-card">
+          <div class="card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="card-body">
+            <pre><code><span class="keyword">class</span> <span class="class-name">Developer</span> {
+  <span class="keyword">constructor</span>() {
+    <span class="this">this</span>.name = <span class="string">"Mohamed"</span>;
+    <span class="this">this</span>.skills = [<span class="string">"PHP"</span>, <span class="string">"Laravel"</span>, <span class="string">"MySQL"</span>];
+    <span class="this">this</span>.passion = <span class="string">"Backend Development"</span>;
+  }
+
+  <span class="function">buildSystems</span>() {
+    <span class="return">return</span> <span class="string">"Scalable & Secure"</span>;
+  }
+}</code></pre>
+          </div>
+        </div>
+        <div class="glow-circle"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container about-container">
+      <div class="about-image" data-aos="fade-right">
+        <div class="image-wrapper">
+          <!-- Placeholder for profile image, using a gradient div for now -->
+          <div class="profile-placeholder">
+            <i class="fas fa-user-code"></i>
+          </div>
+        </div>
+      </div>
+      <div class="about-content" data-aos="fade-left">
+        <h2 class="section-title">About Me</h2>
+        <p class="lead">Graduated from the Faculty of Computers and Information (2024) with a GPA of 3.4.</p>
+        <p>I specialize in backend development using <strong>PHP (Native & Laravel)</strong> and <strong>MySQL</strong>.
+          My focus is on building full web systems including authentication, dashboards, REST APIs, and complex database
+          designs.</p>
+        <p>While my strength lies in the backend, I am also proficient in frontend technologies like HTML, CSS,
+          Bootstrap, and JavaScript. I am currently expanding my stack with Node.js and React to become a Senior
+          Full-Stack Developer.</p>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>3.4</h3>
+            <p>GPA</p>
+          </div>
+          <div class="stat-item">
+            <h3>10+</h3>
+            <p>Projects</p>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Commitment</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">Technical Skills</h2>
+      <div class="skills-grid">
+        <!-- Backend -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-tags">
+            <span>PHP</span>
+            <span>Laravel</span>
+            <span>MySQL</span>
+            <span>REST APIs</span>
+            <span>Authentication</span>
+            <span>MVC Pattern</span>
+          </div>
+        </div>
+        <!-- Frontend -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+          <div class="skill-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>React.js (Learning)</span>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+          <div class="skill-tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>phpMyAdmin</span>
+            <span>Database Design</span>
+            <span>Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">My Services</h2>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up">
+          <div class="icon-box"><i class="fas fa-database"></i></div>
+          <h3>Backend Development</h3>
+          <p> robust server-side logic, API development, and database management using PHP and Laravel.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-box"><i class="fas fa-layer-group"></i></div>
+          <h3>Full Web Systems</h3>
+          <p>Building complete systems from scratch including membership platforms, e-commerce stores, and dashboards.
+          </p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-box"><i class="fas fa-bug"></i></div>
+          <h3>Bug Fixing & Optimization</h3>
+          <p>Debugging existing code, optimizing database queries, and ensuring secure, clean code practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">Featured Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <div class="placeholder-img color-1"></div>
+          </div>
+          <div class="project-info">
+            <h3>Et3allem Bbasata</h3>
+            <p class="project-desc">An educational platform designed to teach programming concepts simply and
+              effectively. Features course management, user progress tracking, and admin dashboard.</p>
+            <div class="tech-stack">
+              <span>Laravel</span>
+              <span>MySQL</span>
+              <span>Bootstrap</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm">View Details</a>
+              <a href="#" class="github-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-image">
+            <div class="placeholder-img color-2"></div>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce System</h3>
+            <p class="project-desc">A full-featured online store with product management, cart functionality, order
+              processing, and secure user authentication.</p>
+            <div class="tech-stack">
+              <span>PHP Native</span>
+              <span>MySQL</span>
+              <span>JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm">View Details</a>
+              <a href="#" class="github-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-image">
+            <div class="placeholder-img color-3"></div>
+          </div>
+          <div class="project-info">
+            <h3>Membership Dashboard</h3>
+            <p class="project-desc">A comprehensive dashboard for managing user memberships, roles, and permissions with
+              detailed reporting features.</p>
+            <div class="tech-stack">
+              <span>Laravel</span>
+              <span>Vue.js</span>
+              <span>Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm">View Details</a>
+              <a href="#" class="github-link"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">Professional Experience</h2>
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Freelance Web Developer</h3>
+            <span class="timeline-date">2024 - Present</span>
+            <p>Developing scalable web applications for diverse clients. Specializing in backend architecture, database
+              design, and full-stack solutions using PHP and Laravel.</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Backend Developer</h3>
+            <span class="timeline-date">Project-Based</span>
+            <p>Built "Et3allem Bbasata", an educational platform. Handled the complete backend logic, database
+              optimization, and admin dashboard creation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Objective -->
+  <section class="objective" id="objective">
+    <div class="container">
+      <div class="objective-box" data-aos="zoom-in">
+        <h2>Career Objective</h2>
+        <p>I aim to become a <strong>Senior Full-Stack / PHP Developer</strong>. I am dedicated to continuous learning
+          and am currently open to roles in Egypt, remote work, or international opportunities where I can contribute to
+          impactful projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title center" data-aos="fade-up">Get In Touch</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>mohamed@example.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>+20 1xx xxxx xxx</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>Egypt / Remote</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" data-aos="fade-left">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-logo">Mohamed<span>.</span></div>
+      <p>&copy; 2025 Mohamed. All Rights Reserved.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
